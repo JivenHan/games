@@ -8,8 +8,8 @@
     />
     <title>출퇴근 서바이버</title>
     <style>html,body{background:#e9dcef;height:100%;margin:0}html:not(.ready) body>*{visibility:hidden}</style>
-    <script type="module" crossorigin src="./assets/index-657PwpUP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DWWLr87Z.css">
+    <script type="module" crossorigin src="./assets/index-DrCulZcj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dta1DwJC.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -51,7 +51,7 @@
         <!-- 단소 할아버지는 단소, 자리 맡기 아줌마는 핸드백으로 시작 무기가 정해져 있다 -->
         <div class="choices" id="gender">
           <button class="choice on" data-g="m"><canvas class="av" width="96" height="96"></canvas><canvas class="wpn" width="48" height="48" data-w="danso"></canvas><span>단소 할아버지</span><small>단소: 몸 주위를 빙글빙글</small></button>
-          <button class="choice" data-g="f"><canvas class="av" width="96" height="96"></canvas><canvas class="wpn" width="48" height="48" data-w="handbag"></canvas><span>자리 맡기 아줌마</span><small>핸드백: 가까운 적에게 휙</small></button>
+          <button class="choice" data-g="f"><canvas class="av" width="96" height="96"></canvas><canvas class="wpn" width="48" height="48" data-w="handbag"></canvas><span>자리 맡기 아줌마</span><small>핸드백: 가까운 적에게 휙, 뚫고 날아감</small></button>
         </div>
         <button id="go" class="btn">출발</button>
         <p class="hint">화면을 누른 채 끌어서 이동해요. 공격은 자동이에요.</p>
@@ -101,7 +101,7 @@
         <div class="badge" id="transfer-badge">환승</div>
         <h2 class="title" id="transfer-title"></h2>
         <p id="transfer-desc"></p>
-        <p class="small">휴식 중에는 시간이 멈춰요. 체력을 조금 채웠어요.</p>
+        <p class="small">갈아타는 동안 게임이 멈춰요.</p>
         <button id="transfer-done" class="btn">환승 완료</button>
       </div>
     </section>
@@ -120,13 +120,16 @@
       <div class="card">
         <h2 class="title" id="result-title"></h2>
         <p id="result-at"></p>
+        <p class="score" id="result-score"></p>
         <div class="stats" id="result-stats"></div>
         <button id="revive" class="btn btn-ad" hidden>광고 보고 부활하기</button>
+        <p class="small" id="revive-note" hidden></p>
         <button id="again" class="btn">다시 출발</button>
+        <button id="rank" class="btn btn-sub" hidden>순위 보기</button>
       </div>
     </section>
 
-    <!-- 하단 고정 배너 광고 (src/banner.ts). 게임 화면과 겹치지 않게 캔버스·HUD·카드는 이 높이만큼 위에서 끝난다 -->
+    <!-- 배너 광고 (src/banner.ts): 정차 중·멈춤 화면에서만 위쪽(토스 버튼 아래)에. 정차 중에는 노선 띠 대신 -->
     <div id="ad-banner" hidden><div id="ad-slot"></div></div>
   </body>
 </html>
