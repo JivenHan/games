@@ -9,8 +9,8 @@
     <title>점프가이</title>
     <!-- 본 CSS·폰트·첫 화면이 준비되기 전에는 보라 배경만 보이게 한다 (main.ts가 html에 .ready를 붙임) -->
     <style>html,body{background:#7b61ff;height:100%;margin:0}html:not(.ready) body>*{visibility:hidden}</style>
-    <script type="module" crossorigin src="./assets/index-CW--0eiR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DlRH7rFw.css">
+    <script type="module" crossorigin src="./assets/index-Bb41-oc4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C-rERPkh.css">
   </head>
   <body>
     <!-- 모든 게임이 같은 캔버스를 쓴다. 지금 고른 게임만 그린다. -->
@@ -98,7 +98,7 @@
           꾸미기
           <span class="coin-count"><i class="coin"></i><span id="menu-coins">0</span></span>
         </button>
-        <p class="extra">최고 기록을 달성하면 옷이 해금되고<br />플레이할수록 코인이 모여요</p>
+        <p class="extra"><span class="ln">최고 기록을 달성하면 옷이 해금되고</span><span class="ln">플레이할수록 코인이 모여요</span></p>
       </div>
     </div>
 
@@ -108,7 +108,7 @@
         <button class="card-back home-btn" type="button" aria-label="메인으로"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4.2l8.5 7.3" fill="none" stroke="#3b2b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 10.2V19.5h4.4v-5.2h3.2v5.2H18V10.2" fill="none" stroke="#3b2b4f" stroke-width="2.4" stroke-linejoin="round" /></svg></button>
         <canvas class="intro-art" width="200" height="130" aria-hidden="true"></canvas>
         <h1>과녁 점프</h1>
-        <p>꾹 누를수록 멀리 뛰어요.<br />과녁 가운데 착지할수록 점수가 높아요!</p>
+        <p><span class="ln">꾹 누를수록 멀리 뛰어요.</span><span class="ln">과녁 가운데 착지할수록 점수가 높아요!</span></p>
         <ul class="rings">
           <li><i style="background: #ffd400"></i><b>10</b><small>목숨 +1</small></li>
           <li><i style="background: #2f80ed"></i><b>7</b></li>
@@ -116,7 +116,7 @@
           <li><i style="background: #ffffff"></i><b>3</b></li>
         </ul>
         <p class="extra">노랑에 연속 착지하면 <b>콤보 x2~x3</b></p>
-        <p class="warn">떨어지면 목숨 -1!<br />갈수록 기둥이 가늘고 멀어져요</p>
+        <p class="warn"><span class="ln">떨어지면 목숨 -1!</span><span class="ln">갈수록 기둥이 가늘고 멀어져요</span></p>
         <button class="btn start-btn" type="button">시작하기</button>
       </div>
     </div>
@@ -126,7 +126,7 @@
         <button class="card-back home-btn" type="button" aria-label="메인으로"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4.2l8.5 7.3" fill="none" stroke="#3b2b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 10.2V19.5h4.4v-5.2h3.2v5.2H18V10.2" fill="none" stroke="#3b2b4f" stroke-width="2.4" stroke-linejoin="round" /></svg></button>
         <canvas class="intro-art" width="200" height="130" aria-hidden="true"></canvas>
         <h1>블록 쌓기</h1>
-        <p>톡! 눌러 점프해서 블록에 올라타요.<br />쌓을수록 블록이 좁아지고, 블록마다 빠르기가 달라요!</p>
+        <p><span class="ln">톡! 눌러 점프해서 블록에 올라타요.</span><span class="ln">쌓을수록 블록이 좁아지고, 블록마다 빠르기가 달라요!</span></p>
         <ul class="rings rings-wide">
           <li><i class="block" style="background: #ffc83d"></i><b>럭키 블록</b><small>점수 +10~20</small></li>
           <li><i class="block" style="background: #c3ccd8"></i><b>찬스 블록</b><small>목숨 +1</small></li>
@@ -142,7 +142,7 @@
         <button class="card-back home-btn" type="button" aria-label="메인으로"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4.2l8.5 7.3" fill="none" stroke="#3b2b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 10.2V19.5h4.4v-5.2h3.2v5.2H18V10.2" fill="none" stroke="#3b2b4f" stroke-width="2.4" stroke-linejoin="round" /></svg></button>
         <canvas class="intro-art" width="200" height="130" aria-hidden="true"></canvas>
         <h1>양궁</h1>
-        <p>탭하면 화살이 흰 선을 따라 날아가요.<br />떠오르는 과녁 가운데를 맞힐수록 점수가 높아요!</p>
+        <p><span class="ln">탭하면 화살이 흰 선을 따라 날아가요.</span><span class="ln">떠오르는 과녁 가운데를 맞힐수록 점수가 높아요!</span></p>
         <ul class="rings">
           <li><i style="background: #ffd400"></i><b>7</b><small>목숨 +1</small></li>
           <li><i style="background: #2f80ed"></i><b>5</b></li>
@@ -150,7 +150,7 @@
           <li><i style="background: #ffffff"></i><b>1</b></li>
         </ul>
         <p class="extra">화살은 무제한! 노랑을 연속으로 맞히면 <b>콤보 x2~x3</b></p>
-        <p class="warn">빗나가거나 과녁을 놓치면 목숨 -1!<br />갈수록 과녁이 작고 빨라져요</p>
+        <p class="warn"><span class="ln">빗나가거나 과녁을 놓치면 목숨 -1!</span><span class="ln">갈수록 과녁이 작고 빨라져요</span></p>
         <button class="btn start-btn" type="button">시작하기</button>
       </div>
     </div>
@@ -160,15 +160,15 @@
         <button class="card-back home-btn" type="button" aria-label="메인으로"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4.2l8.5 7.3" fill="none" stroke="#3b2b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 10.2V19.5h4.4v-5.2h3.2v5.2H18V10.2" fill="none" stroke="#3b2b4f" stroke-width="2.4" stroke-linejoin="round" /></svg></button>
         <canvas class="intro-art" width="200" height="130" aria-hidden="true"></canvas>
         <h1>트램펄린</h1>
-        <p>매트에 닿을 때 톡! 누르면 더 높이 튀어요.<br />공중에서 톡! 누를 때마다 한 바퀴씩 돌아요!</p>
+        <p><span class="ln">매트에 닿을 때 톡! 누르면 더 높이 튀어요.</span><span class="ln">공중에서 톡! 누를 때마다 한 바퀴씩 돌아요!</span></p>
         <ul class="rings">
           <li><b>1바퀴</b><small>2</small></li>
           <li><b>2바퀴</b><small>4</small></li>
           <li><b>3바퀴</b><small>8</small></li>
           <li><b>4바퀴</b><small>12</small></li>
         </ul>
-        <p class="extra">완벽 타이밍은 더 높이 튀고 <b>+2점</b>,<br />연속이면 4·6점!<br />완벽 타이밍 <b>3번 연속</b>이면 목숨 +1!<br />튈수록 점점 빨라져요</p>
-        <p class="warn">타이밍을 놓치거나 다 못 돌고 넘어지면 목숨 -1!</p>
+        <p class="extra"><span class="ln">완벽 타이밍은 더 높이 튀고 <b>+2점</b>,</span><span class="ln">연속이면 4·6점!</span><span class="ln">완벽 타이밍 <b>3번 연속</b>이면 목숨 +1!</span><span class="ln">튈수록 점점 빨라져요</span></p>
+        <p class="warn">타이밍을 놓치거나 다&nbsp;못&nbsp;돌고 넘어지면 목숨 -1!</p>
         <button class="btn start-btn" type="button">시작하기</button>
       </div>
     </div>
@@ -196,7 +196,7 @@
     <div id="pause" class="overlay" hidden>
       <div class="card">
         <h2>잠깐 멈췄어요</h2>
-        <p class="extra">그만해도 지금 점수까지 기록되고<br />코인도 받아요</p>
+        <p class="extra"><span class="ln">그만해도 지금 점수까지 기록되고</span><span class="ln">코인도 받아요</span></p>
         <button id="resume-btn" class="btn" type="button">계속하기</button>
         <button id="quit-btn" class="btn btn-sub" type="button"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4.2l8.5 7.3" fill="none" stroke="#3b2b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 10.2V19.5h4.4v-5.2h3.2v5.2H18V10.2" fill="none" stroke="#3b2b4f" stroke-width="2.4" stroke-linejoin="round" /></svg>그만하기</button>
       </div>
