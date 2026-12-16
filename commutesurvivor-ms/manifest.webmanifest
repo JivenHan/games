@@ -1,0 +1,23 @@
+{
+  "name": "출퇴근 서바이버",
+  "short_name": "출퇴근 서바이버",
+  "description": "출퇴근 경로의 역을 고르면 그 시간 동안 지하철 객실에 몰려오는 피로 몬스터를 버티는 도트 서바이버 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#5a3d5c",
+  "theme_color": "#5a3d5c",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/narrow.png", "sizes": "768x1366", "type": "image/png", "form_factor": "narrow", "label": "출퇴근 서바이버 게임 화면" },
+    { "src": "screenshots/wide.png", "sizes": "1366x768", "type": "image/png", "form_factor": "wide", "label": "출퇴근 서바이버 시작 화면" }
+  ]
+}
